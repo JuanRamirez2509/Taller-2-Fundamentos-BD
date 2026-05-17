@@ -18,7 +18,7 @@ app.add_middleware(
 # TODO: conectarse al cluster Admonsis  
 # client = MongoClient("mongodb://<usuario>:<contraseña>@157.253.236.88:8087")
 
-client = MongoClient("mongodb://ISIS2304C25202610:SzNQ0EnxCR7Q@157.253.236.88:8087/?authSource=ISIS2304C25202610")
+client = MongoClient(os.environ["MONGO_URI"])
 # TODO: conectarse a la base de datos Admonsis  
 # db = client["ISIS*******"]
 db = client["ISIS2304C25202610"]
